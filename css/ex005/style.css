@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+
+body { 
+
+  background-color: aquamarine;
+}
+
+.modulo {
+    background-color: azure;
+    color: blueviolet;
+    text-align: center;
+    font-size: larger;
+    font-family: sans-serif ;
+}
+
+.basico {
+    color: yellow;
+    background-color: black;
+    text-align: center;
+    background-color: ;
+}
+
+.intermediario {
+
+color: red;
+background-color: black;
+    text-align: center;
+    font-size: larger;
+    font-family: sans-serif ;
+
+}
+.avancado {
+    color: yellowgreen;
+    background-color: black;
+    text-align: center;
+    font-size: larger;
+    font-family: sans-serif ;
+
+
+}
+
+
+.destaque {
+    background-color: yellow;
+}
+
+
+

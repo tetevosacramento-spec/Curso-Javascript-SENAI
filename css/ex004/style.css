@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  background-color: aqua;
+  font-family:
+    "Courier New", sans-serif, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  font-family: sans-serif;
+  width: min-content;
+  background-position: center);
+}
+
+p {
+  width: auto;
+  background-position: 0cqmax;
+  backdrop-filter: initial;
+
+}
+
+section {
+    display: flex;
+    justify-content: center;
+
+}
+
+div {
+    
+}
+
+div header {
+
+}
