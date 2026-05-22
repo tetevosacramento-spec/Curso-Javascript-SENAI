@@ -1,11 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
+  </head>
+  <body>
     
-</body>
+        <H1>PEGAR ELEMENTOS</H1>
+
+    <p>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veniam rerum
+      doloremque reiciendis culpa dolor sint sapiente pariatur animi assumenda
+      qui, natus, minus exercitationem officia. Esse sed molestias accusamus
+      corrupti numquam.
+    </p>
+
+    <p>Testando</p>
+     
+
+    <div id="container">
+        TESTES
+    </div>
+
+
+    <ul>
+        <li class="item">
+            item 1
+        </li>
+        <li class="item">item 2</li>
+    </ul>
+
+    <script>
+       let elemento = window.document.getElementById('container')
+        console.log(elemento);
+
+        elemento.style.backgroundColor = "Red"
+        elemento.style.color ="white"
+        
+
+       let itemLista = window.document.getElementsByClassName("item")
+        console.log(itemLista);
+
+
+        itemLista.style.backgroundColor = "Green"
+        
+    </script>
+  </body>
 </html>

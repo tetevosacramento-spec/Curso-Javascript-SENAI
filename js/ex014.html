@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>somar valores</h1>
+    <input type="number" name="numero1" id="numero1" />
+    +
+    <input type="number" name="numero2" id="numero2" />
+
+    <input type="button" value="Somar" onclick="somarNumeros()" />
+
+    <p id="resultado"></p>
+
+    <!-- <input type="button" value="Clique aqui" onclick="mostrarMensagens()"> -->
+    <!-- <input type="button" value="Clique aqui" onclick="trocarCor()"> -->
+
+    <script>
+      function somarNumeros(params) {
+        let numero1 = document.getElementById("numero1").value;
+        let numero2 = document.getElementById("numero1").value;
+        let soma = numero1 + numero2;
+        let paragrafo = document.getElementById("resultado")
+        paragrafo.innerHTML = `o resultado da soma é <strong>${soma}</strong> ` 
+      }
+      function mostrarMensagens(params) {
+        console.log("clique no botão");
+      }
+
+      function trocarCor(params) {
+        window.document.body.style.backgroundColor = "red";
+      }
+    </script>
+  </body>
+</html>
