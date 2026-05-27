@@ -13,20 +13,22 @@
 
     <input type="button" value="Somar" onclick="somarNumeros()" />
 
-    <p id="resultado"></p>
+    <p id="resultado">Resultado..</p>
 
     <!-- <input type="button" value="Clique aqui" onclick="mostrarMensagens()"> -->
     <!-- <input type="button" value="Clique aqui" onclick="trocarCor()"> -->
 
     <script>
       function somarNumeros(params) {
-        let numero1 = document.getElementById("numero1").value;
-        let numero2 = document.getElementById("numero1").value;
+        let numero1 = Number (document.getElementById("numero1").value);
+        let numero2 = Number (document.getElementById("numero1").value);
+
         let soma = numero1 + numero2;
+        
         let paragrafo = document.getElementById("resultado")
-        paragrafo.innerHTML = `o resultado da soma é <strong>${soma}</strong> ` 
+        paragrafo.innerHTML = `o resultado da soma é <strong>${soma}</strong>` 
       }
-      function mostrarMensagens(params) {
+      function mostrarMensagens( ) {
         console.log("clique no botão");
       }
 
