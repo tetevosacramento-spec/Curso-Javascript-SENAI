@@ -1,77 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Formuário</title>
-</head>
+  </head>
 
-<style>
-    label{
-        display: block;
+  <style>
+    @import url(
+      https://fonts.googleapis.com/css2?family=Roboto:ital,
+      wght@0,
+      100..900;1,
+      100..900&display=swap" rel="stylesheet
+    );
+
+    * {
+      margin: 1px;
+      padding: 0px;
+      box-sizing: border-box;
     }
 
-    .label-radio{
-        display: inline;
+    body {
+      height: 100vh;
+      align-items: center;
+      justify-content: center;
+      display: flex;
     }
 
-    .password{
- background-color: ;
+    h1 {
+      margin-bottom: 20px;
     }
-</style>
 
+    form {
+      background-color: rgb(203, 207, 211);
+      width: 300px;
+      border-radius: 10px;
+      border: 1px solid black;
+      box-shadow: black;
+      padding: 15px;
+    }
 
+    label {
+      display: block;
+      margin-bottom: 10px;
+      border-radius: 1px;
+    }
 
+    input {
+      margin-bottom: 10px;
+      width: 100%;
+      padding: 10px;
+      border-radius: 10px;
+      border: none;
+      box-shadow: 2px 1px 1px 0px rgb(rgb(0, 0, 0));
+    }
 
-<body>
+    .radio,
+    .checkbox {
+      width: 10px;
+    }
 
-    <h1>Trabalhando com formulários</h1>
-    
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: blue;
+      color: aquamarine;
+      margin-top: 20px;
+      border-radius: 100px;
+      cursor: pointer;
+      box-shadow: rgb(red, green, blue);
+    }
 
+    button:hover {
+      background-color: brown;
+    }
 
+    input:focus {
+      outline: none;
+      box-shadow: 2px 1px 5px 0px rgba(blue);
+    }
+  </style>
+
+  <body>
     <form method="post">
+      <h1>Trabalhando com formulários</h1>
 
-        <label for="nome">Nome:</label>
-        <input type="text" id="nome" required>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" placeholder="Escreva seu nome" required />
 
-        <label for="idade">Idade</label>
-        <input type="number" name="idade" id="idade" max="10" min="5" required>
+      <label for="idade">Idade</label>
+      <input
+        type="number"
+        name="idade"
+        id="idade"
+        placeholder=" Idade"
+        max="10"
+        min="5"
+      />
 
-        <label for="">Notas</label>
-        <input type="number" name="" id="notas" min="0" max="10" step="0.1" >
+      <label for="">Notas</label>
+      <input
+        type="number"
+        name=""
+        id="notas"
+        placeholder="Digite dua Nota"
+        min="0"
+        max="10"
+        step="0.1"
+      />
 
-        <label for="">senha</label>
-        <input type="password" name="" id="password">
+      <label for="">senha</label>
+      <input
+        type="password"
+        name=""
+        id="password"
+        placeholder="Coloque sua Senha"
+      />
 
+      <label for="">Email</label>
+      <input type="email" name="" id="email" placeholder="Email" required />
 
+      <label for="casado">Estado Civil:</label>
+      <input class="radio" type="radio" name="status" id="casado" />Casado
+      <input class="radio" type="radio" name="status" id="casado" />Solteiro
+      <input class="radio" type="radio" name="status" id="casado" />Víuvo
 
-        <label for="">Email</label>
-        <input type="email" name="" id="email" required>
+      <label for="">ATIVIDADES</label>
+      <input class="checkbox" type="checkbox" name="Bike" id="Bike" />Bike
+      <input
+        class="checkbox"
+        type="checkbox"
+        name="Natação"
+        id="Natação"
+      />Natação
+      <input class="checkbox" type="checkbox" name="Box" id="Box" />Box
 
-        <label for="casado">Casado:</label>
-        <input type="radio" name="status" id="casado">
-
-        <label for="ativo" class="label-radio">Solteiro</label>
-        <input type="radio" name="status" id="ativo">
-
-        <label for="" class="label-radio">Viuvo:</label>
-        <input type="radio" name="status" id="desligado">
-
-
-        
-        <label for="">Natação</label>
-        <input type="checkbox" name="" id="">
-
-
-        <label for="">Bike</label>
-        <input type="checkbox" name="" id="">
-    
-
-        <button type="submit">Enviar</button>
-    
-    
+      <button type="submit">Enviar</button>
     </form>
 
+    <script>
+      let form = document.getElementById(`form`);
 
-</body>
+      form.addEventListener(`submit`, function (event) {
+        event.preventDefault; // Para cancelar e prevenir o comportamento padrão (Enviar Formulário)
+        console.log("O submit aconteceu");
+        alert("Formulário enviado!");
+
+        let nomeUsuario = document.getElementById("nome").value;
+        alert(`Olá,${nomeUsuario}, Formulário enviado!!`);
+      });
+
+      let input = document.querySelector(".checkbox")[0];
+      
+      let body = document.querySelector(`body`);
+      body.addEventListener("keypress", function (event) {});
+      body.addEventListener(``, function (event) {
+        if (event.key) {
+            console.log(event);
+            console.log("A Tecla 'F' foi Pressionada");
+            body.style.backgroundColor = 'green'
+
+           window.location 
+
+        }    
+        console.log(event);
+        console.log("A tecla foi pressionada");
+      });
+    </script>
+  </body>
 </html>
